@@ -1,8 +1,8 @@
 # About 
 This wiki is a cheatsheet for Matlab RVC Toolbox.
 
-Note: 
-RVC = Robotics + Vision + Control
+Note:   
+RVC = Robotics + Vision + Control   
 Book refers to _Robotics, vision and control fundamental algorithms in MATLAB_ by Peter Corke
 
 ## General 
