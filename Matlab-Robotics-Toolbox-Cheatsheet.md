@@ -18,6 +18,40 @@ help t2r                 % show tr2 function help
 help SerialLink/ikine    % show SerialLink class ikine function help
 ```
 
+## Position and orientation
+### 2D
+``` matlab
+% SE2 3x3 matrix
+% x = 1, y = 2, theta = 30 deg 
+T1 = se2(1, 2, 30*pi/180);
+
+% plot SE2, frame name = '1', color = red
+trplot2(T1, 'frame', '1', 'color', 'r'); 
+
+p = [0 1]';    % 2x1 vector euclidean form
+hp = e2h(p);   % euclidean to homogeneous 3x1 vector
+p = h23(hp);   % homogeneous to euclidean
+```
+
+### 3D Rotation
+**Rotation**
+``` matlab
+R = eye(3);  % identity 3x3
+trplot(R);   % plot rotation
+
+R = rotx(pi/2);  % rotate around x axis pi/2 same for roty, rotz
+tranimate(R);    % animate rotation from world to R
+```
+
+**Euler**
+``` matlab
+% R = Rz * Ry * Rz 
+R = eul2r(0.1, 0.2, 0.3)   % euler to rotation
+```
+
+Reference: 
+ - RVC: Chapter 2
+
 ## Kinematic
 **Configure Robot**
 ``` matlab 
