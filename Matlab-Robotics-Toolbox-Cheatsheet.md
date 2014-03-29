@@ -47,6 +47,19 @@ tranimate(R);    % animate rotation from world to R
 ``` matlab
 % R = Rz * Ry * Rz 
 R = eul2r(0.1, 0.2, 0.3)   % euler to rotation
+tr2eul(R)      % rotation to euler, returns [0.1 0.2 0.3]
+```
+
+**Axis angle**
+```
+R = angvec2r(pi/2, [1 0 0]);   % rotation around x for pi/2 deg 
+T = angvec2tr(pi/2, [1 0 0]);  % 4 by 4 homogeneous form
+[theta, v] = tr2angvec(R);     % rotation to angle + axis
+[theta, v] = tr2angvec(T);     % transform to angle + axis
+```
+
+**Quaternion**
+``` matlab
 ```
 
 Reference: 
