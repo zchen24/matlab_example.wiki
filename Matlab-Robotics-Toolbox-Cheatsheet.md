@@ -65,6 +65,18 @@ T = angvec2tr(pi/2, [1 0 0]);  % 4 by 4 homogeneous form
 Reference: 
  - RVC: Chapter 2
 
+## Trajectory
+**Smooth 1D**
+``` matlab
+% Quintic interpolation
+tpoly(0, 1, 50);                  % 0 to 1 in 50 steps, plot s, sd, sdd 
+[s, sd, sdd] = tpoly(0, 1, 50);   % same as above, returns s, sd, sdd
+tpoly(0, 1, 50, 0.5, 0);          % specify start & stop velocity
+
+% Linear segment with parabolic blend (LSPB)
+s = lspb(0, 1, 50);
+```
+
 ## Kinematic
 **Configure Robot**
 ``` matlab 
