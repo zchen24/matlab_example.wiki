@@ -1,3 +1,16 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [About](#about)
+	- [General](#general)
+	- [Position and orientation](#position-and-orientation)
+		- [2D](#2d)
+		- [3D Rotation](#3d-rotation)
+	- [Trajectory](#trajectory)
+			- [Orientation Interpolation](#orientation-interpolation)
+	- [Kinematic](#kinematic)
+	- [Trajectory Generation & Plot](#trajectory-generation-&-plot)
+	- [Dynamics](#dynamics)
+
 # About 
 This wiki is a cheatsheet for Matlab RVC Toolbox.
 
