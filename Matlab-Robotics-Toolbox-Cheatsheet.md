@@ -19,7 +19,7 @@ help t2r                 % show tr2 function help
 help SerialLink/ikine    % show SerialLink class ikine function help
 ```
 
-** Page Links
+## Page Links
 
 * [Position & Orientation](wiki/Robotics-Position-&-Rotation)
 * [Rototics Trajectory Generation](wiki/Robotics-Trajectory)
