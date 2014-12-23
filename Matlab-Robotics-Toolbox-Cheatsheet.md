@@ -77,6 +77,38 @@ tpoly(0, 1, 50, 0.5, 0);          % specify start & stop velocity
 s = lspb(0, 1, 50);
 ```
 
+#### Orientation Interpolation 
+
+**Convert to RPY**
+
+```matlab
+% construct R0, R1 
+R0 = rotz(-1) * roty(-1);
+R1 = rotz(1) * roty(1);
+
+% convert to rpy 
+rpy0 = tr2rpy(R0); rpy1 = tr2rpy(R1); 
+
+% create traj
+rpy = mtraj(@tpoly, rpy0, rpy1, 50);
+
+% animate result
+tranimate(rpy2tr(rpy));
+```
+
+**Quaternion** 
+
+```matlab
+% convert to quat
+q0 = Quaternion(R0);
+q1 = Quaternion(R1);
+
+% interp (SLERP: Spherical Linear Interpolation)
+q = interp(q0, q1, [0:49]/49);   % note r is clipped to [0,1] 
+
+% animate result 
+tranimate(q);
+```
 ## Kinematic
 **Configure Robot**
 ``` matlab 
