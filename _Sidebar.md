@@ -2,6 +2,6 @@
 
 ### Robotics 
 
-* [Position & Orientation](wiki/Robotics-Position-&-Rotation)
-* [Rototics Trajectory Generation](wiki/Robotics-Trajectory)
-* [Robotics Kinematics](wiki/Robotics-Kinematics)
+* [Position & Orientation](/zchen24/matlab_example/wiki/Robotics-Position-&-Rotation)
+* [Rototics Trajectory Generation](/zchen24/matlab_example/wiki/Robotics-Trajectory)
+* [Robotics Kinematics](/zchen24/matlab_example/wiki/Robotics-Kinematics)
