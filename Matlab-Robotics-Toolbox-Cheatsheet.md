@@ -21,9 +21,10 @@ help SerialLink/ikine    % show SerialLink class ikine function help
 
 ## Page Links
 
-* [Position & Orientation](wiki/Robotics-Position-&-Rotation)
-* [Rototics Trajectory Generation](wiki/Robotics-Trajectory)
-* [Robotics Kinematics](wiki/Robotics-Kinematics)
+* [CH02 Position & Orientation](/zchen24/matlab_example/wiki/Robotics-Position-&-Rotation)
+* [CH07 Robotics Kinematics](/zchen24/matlab_example/wiki/Robotics-Kinematics)
+* [Rototics Trajectory Generation](/zchen24/matlab_example/wiki/Robotics-Trajectory)
+
 
 
 
